@@ -1,0 +1,13 @@
+
+Sounds
+- Sound Effect by <a href="https://pixabay.com/users/kave_msri-48093450/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=314055">kave msri</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=314055">Pixabay</a>
+last-seconds.mp3, cut all but last 10s
+- Sound Effect by <a href="https://pixabay.com/users/floraphonic-38928062/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=186972">floraphonic</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=186972">Pixabay</a>
+time-over.mp3, shortened to 4s by fade out and cutting
+
+Tools
+- Visual Studio Code
+- GitHub Copilot
+- Audacity
+
+Letter dice distribution from Finnish Boggle
